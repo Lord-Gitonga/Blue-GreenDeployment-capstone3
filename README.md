@@ -161,6 +161,15 @@ This project demonstrated:
 ---
 ## Images
 Attached are image paths to the instances and the running deployments
+<img width="1475" height="433" alt="RegisteredTargetHealthStatus" src="https://github.com/user-attachments/assets/2af2ea21-e50c-4638-a77c-a27bbcb1b3cc" />
+<img width="1822" height="328" alt="green-instance-public" src="https://github.com/user-attachments/assets/ba74e1cc-7ccd-4a40-b5e2-b1f2760210e8" />
+<img width="917" height="288" alt="green-instance-healthcheck" src="https://github.com/user-attachments/assets/d750898f-cd0c-4e8e-b502-ed556a19d377" />
+<img width="1816" height="820" alt="Both-Healthy-Instances" src="https://github.com/user-attachments/assets/55b4091b-3925-4213-9ce7-51d428af8439" />
+<img width="1822" height="842" alt="Blue-Target-Healthy" src="https://github.com/user-attachments/assets/96c52b53-4c18-4af8-8eb7-eef1b55ca8fe" />
+<img width="1116" height="582" alt="blue-health" src="https://github.com/user-attachments/assets/65c7c081-a908-4edd-9d24-ced953fa6ce2" />
+<img width="1080" height="571" alt="BlueGreen" src="https://github.com/user-attachments/assets/0ce7032a-74ad-4226-81b8-7bc13f78746e" />
+
+
 
 
 ## Future Improvements
